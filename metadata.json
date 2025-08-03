@@ -1,0 +1,5 @@
+{
+  "name": "Corrector de Artículos AI",
+  "description": "Una aplicación para analizar artículos de opinión, encontrar errores gramaticales y ortográficos, y generar un informe de corrección detallado con sugerencias.",
+  "requestFramePermissions": []
+}
